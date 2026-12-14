@@ -1,5 +1,5 @@
 AMS2CustomEvent End-User License Agreement (EULA)
-Copyright (c) 2026 Martin Wolf. All rights reserved.
+Copyright (c) 2026 Martin J. Wolf. All rights reserved.
 
 1. Grant of License
 You are granted a free, non-exclusive, non-transferable, revocable license to download, install, and use AMS2CustomEvent ("the Software") for personal, non-commercial purposes.
