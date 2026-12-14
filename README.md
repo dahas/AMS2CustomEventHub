@@ -1,4 +1,4 @@
-# AMS2CustomEvent
+# AMS2 Custom Event Hub
 
 Configure custom events and launch AUTOMOBILISTA2 with 1-click.
 
