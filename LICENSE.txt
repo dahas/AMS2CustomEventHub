@@ -1,0 +1,24 @@
+AMS2CustomEvent End-User License Agreement (EULA)
+Copyright (c) 2026 Martin Wolf. All rights reserved.
+
+1. Grant of License
+You are granted a free, non-exclusive, non-transferable, revocable license to download, install, and use AMS2CustomEvent ("the Software") for personal, non-commercial purposes.
+
+2. Restrictions
+You may NOT:
+- Sell, rent, lease, sublicense, or otherwise commercially distribute or exploit the Software.
+- Redistribute modified versions of the Software without prior written permission from the author.
+- Decompile, disassemble, or reverse engineer the Software, except to the extent permitted by applicable law.
+- Remove or alter any copyright, trademark, or other proprietary notices contained in the Software.
+
+3. Ownership
+The Software is licensed, not sold. All rights, title, and interest in and to the Software remain the exclusive property of the author.
+
+4. Third-Party Trademarks
+AUTOMOBILISTA 2 and related names are trademarks of their respective owners. This Software is an independent third-party utility and is not affiliated with or endorsed by Reiza Studios.
+
+5. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. YOU USE THE SOFTWARE AT YOUR OWN RISK.
+
+6. Limitation of Liability
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES (INCLUDING, WITHOUT LIMITATION, LOSS OF DATA, CORRUPTED GAME FILES, OR SYSTEM INTERRUPTIONS) ARISING OUT OF THE USE OR INABILITY TO USE THE SOFTWARE.
