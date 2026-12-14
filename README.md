@@ -3,7 +3,7 @@
 Configure custom events and launch AUTOMOBILISTA2 with 1-click.
 
 ### Installation
-Download and install the latest version from [here](https://github.com/dahas/AMS2CustomEventHub/releases/latest/download/AMS2CustomEvent-win-Setup.exe). 
+Download and install the latest version from [here](https://github.com/dahas/AMS2CustomEventHub/releases/latest/download/AMS2CEHub-win-Setup.exe). 
 
 ### Updates
 Available updates are installed automatically in the background when starting the app.
