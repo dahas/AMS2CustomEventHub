@@ -1,4 +1,4 @@
-AMS2CustomEvent End-User License Agreement (EULA)
+AMS2 Custom Event Hub End-User License Agreement (EULA)
 Copyright (c) 2026 Martin J. Wolf. All rights reserved.
 
 1. Grant of License
