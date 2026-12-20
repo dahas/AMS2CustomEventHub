@@ -12,7 +12,7 @@ Available updates are installed automatically in the background when starting th
 This app has no code-signing certificate. Therefore Windows SmartScreen will likely show a warning when you install or run it for the first time. To run it anyway, click "More info" and then "Run anyway".
 
 ### Antivirus / Windows Defender False Positive:
-Because the AMS2Broker uses DLL injection to communicate with AMS2 and is not digitally signed, antivirus software (including Windows Defender) may flag or quarantine Launcher.exe or PatcherAPI.dll as a false positive.
+The App uses the AMS2Broker to launch the game. Since the AMS2Broker uses DLL injection to communicate with AMS2 and is not digitally signed, antivirus software (including Windows Defender) may flag or quarantine Launcher.exe or PatcherAPI.dll as a false positive.
 
 If files disappear or fail to launch:
 
